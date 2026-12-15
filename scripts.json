@@ -13,37 +13,46 @@
    {
     "hi": "साल 1518। एक औरत सड़क पर नाचने लगी… और रुक ही नहीं पाई।",
     "en": "Year 1518. A woman began dancing in the street... and could not stop.",
-    "img": "medieval european street 1518, a woman dancing alone at dusk, villagers watching"
+    "img": "medieval european street at dusk, lone dancing figure as a dark silhouette",
+    "kw": "old european street night fog",
+    "pop": "1518"
    },
    {
     "hi": "स्ट्रासबर्ग शहर में फ्राउ ट्रोफिया कई दिनों तक नाचती रही।",
     "en": "In Strasbourg, Frau Troffea danced for days.",
-    "img": "exhausted woman dancing, medieval town square, torchlight"
+    "img": "dark silhouette of a dancing woman in a medieval town square, torchlight, far away",
+    "kw": "woman silhouette dancing night"
    },
    {
     "hi": "एक हफ़्ते में दर्जनों लोग उसके साथ नाचने लगे। एक महीने में करीब चार सौ।",
     "en": "Within a week dozens joined her. Within a month, around four hundred.",
-    "img": "large crowd dancing frantically in medieval city, night, torches"
+    "img": "large crowd dancing frantically in medieval city, night, torches",
+    "kw": "crowd silhouettes night torch",
+    "pop": "400 PEOPLE"
    },
    {
     "hi": "अधिकारियों को लगा कि नाचने से लोग ठीक हो जाएँगे। उन्होंने मंच बनवाया और संगीतकार बुलाए।",
     "en": "Officials thought dancing would cure them, so they built a stage and hired musicians.",
-    "img": "medieval wooden stage with musicians playing, crowd dancing"
+    "img": "medieval wooden stage with musicians playing, crowd dancing",
+    "kw": "stage spotlight dark theater"
    },
    {
     "hi": "कहा जाता है कि थकान और दिल की परेशानी से कुछ लोगों की मौत हो गई।",
     "en": "It is said some people died from exhaustion and heart problems.",
-    "img": "medieval dancers collapsing from exhaustion, dark mood"
+    "img": "empty medieval square at night with scattered shoes on the cobblestones",
+    "kw": "candle flame dark"
    },
    {
     "hi": "आज भी वैज्ञानिक पक्का नहीं जानते कि ऐसा क्यों हुआ। शायद डर और तनाव?",
     "en": "Even today scientists are not sure why. Perhaps fear and stress?",
-    "img": "foggy empty medieval street, question mark atmosphere, mysterious"
+    "img": "foggy empty medieval street, question mark atmosphere, mysterious",
+    "kw": "foggy empty street night"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "The Dancing Plague · 1518"
@@ -62,37 +71,46 @@
    {
     "hi": "साल 897। रोम में एक मुर्दे पर मुक़दमा चला।",
     "en": "Year 897. In Rome, a dead man was put on trial.",
-    "img": "dark medieval Rome church interior, candles, eerie"
+    "img": "dark medieval Rome church interior, candles, eerie",
+    "kw": "dark church interior candles",
+    "pop": "897 AD"
    },
    {
     "hi": "पोप स्टीफ़न छठे ने पुराने पोप फ़ॉर्मोसस की क़ब्र खुदवाई।",
     "en": "Pope Stephen VI had the grave of the earlier Pope Formosus dug up.",
-    "img": "medieval tomb being opened at night, priests with torches"
+    "img": "open stone tomb at night in a medieval churchyard, torches, fog, no people",
+    "kw": "cemetery night fog"
    },
    {
     "hi": "लाश को पोप के कपड़े पहनाकर कुर्सी पर बिठाया गया।",
     "en": "The corpse was dressed in papal robes and seated on a throne.",
-    "img": "skeleton in papal robes seated on a throne, gothic hall"
+    "img": "empty ornate papal throne in a dark gothic hall, dusty robes draped over it",
+    "kw": "skull dark"
    },
    {
     "hi": "एक डिकन लाश की तरफ़ से जवाब देता रहा, और अदालत ने उसे दोषी ठहरा दिया।",
     "en": "A deacon answered on the corpse's behalf, and the court found it guilty.",
-    "img": "medieval church court, judges in robes, tense mood"
+    "img": "dark medieval church court hall, empty judge benches, candles",
+    "kw": "courtroom gavel dark"
    },
    {
     "hi": "सज़ा में उसकी उँगलियाँ काट दी गईं और लाश को तिबर नदी में फेंक दिया गया।",
     "en": "As punishment, his fingers were cut off and the body was thrown into the Tiber river.",
-    "img": "dark river at night, medieval Rome silhouette, mist"
+    "img": "dark river at night, medieval Rome silhouette, mist",
+    "kw": "river night mist",
+    "pop": "THE TIBER"
    },
    {
     "hi": "कहा जाता है कि कुछ महीनों बाद ग़ुस्साई जनता ने स्टीफ़न को जेल में डाल दिया, जहाँ उसे मार दिया गया।",
     "en": "It is said that months later angry crowds jailed Stephen, and he was killed in prison.",
-    "img": "medieval dungeon cell, dim light, iron bars"
+    "img": "medieval dungeon cell, iron bars, dim light, straw on the floor",
+    "kw": "prison cell dark"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "A Corpse On Trial · 897"
@@ -111,37 +129,46 @@
    {
     "hi": "साल 1816। यूरोप और अमेरिका में गर्मी आई ही नहीं।",
     "en": "Year 1816. Summer never arrived in Europe and North America.",
-    "img": "gloomy grey sky over 19th century village, no sunshine"
+    "img": "gloomy grey sky over 19th century village, no sunshine",
+    "kw": "gloomy overcast sky clouds",
+    "pop": "1816"
    },
    {
     "hi": "जून में भी बर्फ़ गिरी और फ़सलें बर्बाद हो गईं।",
     "en": "Snow fell even in June, and crops were ruined.",
-    "img": "snow covering green fields, frozen crops, 1816 farm"
+    "img": "snow covering green fields, frozen crops, 1816 farm",
+    "kw": "snow farm field winter"
    },
    {
     "hi": "वजह थी इंडोनेशिया का तंबोरा ज्वालामुखी, जो 1815 में फटा था।",
     "en": "The cause was Indonesia's Mount Tambora, which erupted in 1815.",
-    "img": "massive volcano eruption, ash cloud, lightning, night sky"
+    "img": "massive volcano eruption, ash cloud, lightning, night sky",
+    "kw": "volcano eruption lava",
+    "pop": "MT TAMBORA"
    },
    {
     "hi": "उसकी राख और गैस ने आसमान ढक लिया और सूरज की रोशनी घट गई।",
     "en": "Its ash and gas veiled the sky and reduced sunlight.",
-    "img": "dark ash filled sky covering the sun, eerie red glow"
+    "img": "dark ash filled sky covering the sun, eerie red glow",
+    "kw": "ash cloud dark sky"
    },
    {
     "hi": "अकाल पड़ा, दाम आसमान छूने लगे और लोग भूख से परेशान हो गए।",
     "en": "Famine spread, prices soared and people went hungry.",
-    "img": "hungry villagers in 19th century street, grey mood"
+    "img": "empty market stall and bare shelves in a 19th century village, grey light",
+    "kw": "empty field storm clouds"
    },
    {
     "hi": "उसी उदास मौसम में एक युवा लेखिका ने कहानी लिखी, जो आगे चलकर 'फ्रैंकनस्टाइन' बनी।",
     "en": "In that gloomy weather, a young writer began a story that became Frankenstein.",
-    "img": "gothic lakeside villa, stormy night, candlelit writing desk"
+    "img": "stormy gothic lakeside villa at night, a single lit window, lightning",
+    "kw": "thunderstorm lightning night"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "The Year Without Summer"
@@ -160,37 +187,46 @@
    {
     "hi": "साल 1665। इंग्लैंड के एक छोटे गाँव ने ख़ुद को क़ैद कर लिया।",
     "en": "Year 1665. A small English village locked itself in.",
-    "img": "small old english village in mist, stone cottages, 1665"
+    "img": "small old english village in mist, stone cottages, 1665",
+    "kw": "village fog morning stone houses",
+    "pop": "1665"
    },
    {
     "hi": "गाँव का नाम था आयम। वहाँ प्लेग पहुँच चुका था।",
     "en": "The village was Eyam. The plague had arrived.",
-    "img": "plague doctor mask on a wooden door, dark village"
+    "img": "plague doctor mask on a wooden door, dark village",
+    "kw": "old wooden door dark"
    },
    {
     "hi": "पादरी की अगुवाई में लोगों ने तय किया कि कोई गाँव से बाहर नहीं जाएगा।",
     "en": "Led by their rector, villagers decided nobody would leave.",
-    "img": "village priest speaking to villagers in a stone church, candlelight"
+    "img": "small stone church interior with candles and empty wooden pews",
+    "kw": "church candles interior"
    },
    {
     "hi": "ताकि बीमारी आस-पास के शहरों तक न फैले।",
     "en": "So the disease would not spread to nearby towns.",
-    "img": "empty road leading away from a quiet village, fog"
+    "img": "empty road leading away from a quiet village, fog",
+    "kw": "empty country road fog"
    },
    {
     "hi": "बाहर से लोग खाना और ज़रूरी सामान गाँव की सीमा पर छोड़ जाते थे।",
     "en": "Outsiders left food and supplies at the village boundary.",
-    "img": "stone boundary marker with baskets of supplies at dawn"
+    "img": "stone boundary marker with baskets of supplies at dawn",
+    "kw": "stone wall mist countryside"
    },
    {
     "hi": "लगभग चौदह महीनों में गाँव के करीब 260 लोग मर गए।",
     "en": "In about fourteen months, around 260 villagers died.",
-    "img": "quiet village graveyard, grey sky, lonely mood"
+    "img": "quiet village graveyard in grey mist, wooden crosses, 17th century",
+    "kw": "graveyard fog",
+    "pop": "260 DEAD"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "The Village That Locked Itself In"
@@ -209,37 +245,46 @@
    {
     "hi": "1920 के दशक में अमेरिका की कुछ लड़कियाँ घड़ियों पर चमकने वाला रंग लगाती थीं।",
     "en": "In the 1920s, some young women in America painted glowing numbers on watches.",
-    "img": "1920s factory women painting watch dials, vintage"
+    "img": "1920s factory workroom with long tables, brushes and jars of glowing green paint, no people",
+    "kw": "vintage factory workers",
+    "pop": "1920s"
    },
    {
     "hi": "उस रंग में रेडियम था, जो ख़तरनाक रेडियोधर्मी तत्व है।",
     "en": "The paint contained radium, a dangerous radioactive element.",
-    "img": "glowing green radioactive paint jar, dark room"
+    "img": "glowing green radioactive paint jar, dark room",
+    "kw": "green glowing light dark",
+    "pop": "RADIUM"
    },
    {
     "hi": "ब्रश की नोक नुकीली रखने के लिए वे उसे होंठों से चाटती थीं।",
     "en": "To keep the brush tips sharp, they would point them with their lips.",
-    "img": "vintage woman holding a small paintbrush near her lips, glowing green"
+    "img": "vintage woman holding a small paintbrush near her lips, glowing green",
+    "kw": "paintbrush paint close up"
    },
    {
     "hi": "उन्हें बताया गया था कि ये बिल्कुल सुरक्षित है।",
     "en": "They had been told it was completely safe.",
-    "img": "1920s office with manager reassuring workers, vintage photo style"
+    "img": "1920s factory floor with long empty tables, a dim bulb, glowing green dust",
+    "kw": "old office vintage"
    },
    {
     "hi": "कुछ सालों में उनके दाँत गिरने लगे और हड्डियाँ कमज़ोर होने लगीं।",
     "en": "Within a few years, their teeth fell out and their bones weakened.",
-    "img": "sad 1920s woman in hospital bed, dim light, dramatic"
+    "img": "empty hospital bed with vintage medical equipment, dim light, 1920s",
+    "kw": "hospital corridor dark"
    },
    {
     "hi": "बीमार लड़कियों ने कंपनी पर मुक़दमा किया, और उनकी लड़ाई से काम की जगहों की सुरक्षा के क़ानून बेहतर हुए।",
     "en": "The sick women sued the company, and their fight led to better workplace safety laws.",
-    "img": "1920s courtroom, women in vintage dresses, determined mood"
+    "img": "1920s courtroom with empty wooden benches, a gavel on the desk",
+    "kw": "courtroom wooden"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "The Radium Girls"
@@ -258,37 +303,46 @@
    {
     "hi": "साल 1962। तंज़ानिया में एक स्कूल की लड़कियाँ हँसने लगीं… और हँसती ही रहीं।",
     "en": "Year 1962. At a school in Tanzania, girls began laughing... and could not stop.",
-    "img": "african village school 1962, girls laughing uncontrollably, dusty yard"
+    "img": "dusty african schoolyard 1962 with an empty classroom door, golden hour, no people",
+    "kw": "african village dusty road",
+    "pop": "1962"
    },
    {
     "hi": "शुरुआत एक स्कूल से हुई, जहाँ कुछ लड़कियों को हँसी के दौरे पड़े।",
     "en": "It began at one school, where some girls had fits of laughter.",
-    "img": "1962 african classroom, students laughing, teacher confused"
+    "img": "empty 1960s african classroom with wooden desks, sunlight through windows",
+    "kw": "school classroom empty"
    },
    {
     "hi": "धीरे-धीरे ये आस-पास के गाँवों में फैल गया।",
     "en": "Slowly it spread to nearby villages.",
-    "img": "african countryside road between villages, golden hour, mysterious"
+    "img": "african countryside road between villages, golden hour, mysterious",
+    "kw": "countryside road africa sunset"
    },
    {
     "hi": "सैकड़ों लोग इसकी चपेट में आए, और कई स्कूल बंद करने पड़े।",
     "en": "Hundreds of people were affected, and several schools had to close.",
-    "img": "closed school building with locked gate, empty yard"
+    "img": "closed school building with locked gate, empty yard",
+    "kw": "empty school building",
+    "pop": "HUNDREDS"
    },
    {
     "hi": "हँसी के साथ रोना, दर्द और बेहोशी भी होती थी।",
     "en": "Along with laughter came crying, pain and fainting.",
-    "img": "worried doctor examining a patient in 1960s clinic"
+    "img": "empty 1960s clinic ward with metal beds and medical instruments, dim light",
+    "kw": "hospital corridor dim"
    },
    {
     "hi": "ये महीनों चला। वैज्ञानिक इसे सामूहिक मनोवैज्ञानिक बीमारी मानते हैं।",
     "en": "It lasted for months. Scientists see it as mass psychogenic illness.",
-    "img": "scientist studying notes in a lab, thoughtful mood, dim light"
+    "img": "desk with handwritten notes, a microscope and a lamp, dim lab",
+    "kw": "laboratory notes microscope"
    },
    {
     "hi": "ऐसे और राज़ जानने के लिए चैनल सब्सक्राइब करो।",
     "en": "Subscribe to the channel for more secrets.",
-    "img": "mysterious dark library with glowing old book, smoky atmosphere"
+    "img": "mysterious dark library with glowing old book, smoky atmosphere",
+    "kw": "dark old library books"
    }
   ],
   "hook": "The Laughter Epidemic · 1962"
