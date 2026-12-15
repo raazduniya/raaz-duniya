@@ -18,6 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
       - run: pip install edge-tts requests pillow google-api-python-client google-auth google-auth-httplib2
       - run: python main.py
         env:
